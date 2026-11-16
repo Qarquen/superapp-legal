@@ -1,0 +1,113 @@
+{
+ "veri": {
+  "saat": 8760,
+  "ilk": "2025-04-26 00:00:00",
+  "son": "2026-04-25 23:00:00",
+  "ort_ptf": 2465.5,
+  "temmuz_2025_ort": 2965.16,
+  "temmuz_beklenen": 2965.16,
+  "eksik": 0
+ },
+ "senaryolar": {
+  "ana_20_40": {
+   "yatirim": 360.0,
+   "katki": 226.4,
+   "geri_odeme": 1.59,
+   "santral_net": 128.8,
+   "primer_mw": 18.1,
+   "primer_gelir": 220.6,
+   "gider": 19.4
+  },
+  "fiyat_2025_ort": {
+   "yatirim": 360.0,
+   "katki": 122.2,
+   "geri_odeme": 2.95,
+   "santral_net": 52.7,
+   "primer_mw": 18.1,
+   "primer_gelir": 123.2,
+   "gider": 19.4
+  },
+  "primer_669": {
+   "yatirim": 360.0,
+   "katki": 84.4,
+   "geri_odeme": 4.26,
+   "santral_net": 128.8,
+   "primer_mw": 18.0,
+   "primer_gelir": 78.1,
+   "gider": 19.4
+  },
+  "kur_62": {
+   "yatirim": 446.4,
+   "katki": 222.9,
+   "geri_odeme": 2.0,
+   "santral_net": 128.8,
+   "primer_mw": 18.1,
+   "primer_gelir": 220.6,
+   "gider": 22.9
+  },
+  "maliyet_arti_20": {
+   "yatirim": 432.0,
+   "katki": 223.5,
+   "geri_odeme": 1.93,
+   "santral_net": 128.8,
+   "primer_mw": 18.1,
+   "primer_gelir": 220.6,
+   "gider": 22.3
+  },
+  "stres_uclu": {
+   "yatirim": 535.7,
+   "katki": 109.3,
+   "geri_odeme": 4.9,
+   "santral_net": 52.7,
+   "primer_mw": 18.1,
+   "primer_gelir": 117.4,
+   "gider": 26.4
+  },
+  "kucuk_10_20": {
+   "yatirim": 180.0,
+   "katki": 110.7,
+   "geri_odeme": 1.63,
+   "santral_net": 128.8,
+   "primer_mw": 9.0,
+   "primer_gelir": 110.3,
+   "gider": 12.2
+  },
+  "ucuz_batarya_eksi_20": {
+   "yatirim": 288.0,
+   "katki": 229.3,
+   "geri_odeme": 1.26,
+   "santral_net": 128.8,
+   "primer_mw": 18.1,
+   "primer_gelir": 220.6,
+   "gider": 16.5
+  },
+  "santral_min_200": {
+   "yatirim": 360.0,
+   "katki": 226.4,
+   "geri_odeme": 1.59,
+   "santral_net": 193.2,
+   "primer_mw": 18.1,
+   "primer_gelir": 220.6,
+   "gider": 19.4
+  }
+ },
+ "el_hesabi": {
+  "yatirim": 360.0,
+  "primer_brut": 244.3,
+  "gider": 19.4,
+  "net": 224.9,
+  "geri_odeme": 1.6,
+  "lp_katki": 226.4,
+  "fark_yuzde": 0.7
+ },
+ "santral_saglama": {
+  "saatlik_ust_sinir": 144.1,
+  "lp_4saat_blok": 128.8
+ },
+ "dusus_yollari": {
+  "1879_1000_500": 2.16,
+  "1000_500": 4.65,
+  "hep_500": 5.56
+ },
+ "esik_5_yil": 563.0
+}
