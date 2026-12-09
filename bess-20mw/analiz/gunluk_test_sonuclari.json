@@ -1,0 +1,13 @@
+{
+ "gun_sayisi": 358,
+ "portfoy_kusursuz_yillik": 372.4,
+ "portfoy_tahminle_yillik": 335.8,
+ "portfoy_yakalama": 0.902,
+ "santral_kusursuz_yillik": 126.6,
+ "santral_tahminle_yillik": 90.0,
+ "santral_yakalama": 0.711,
+ "not": "Yıllık değerler batarya giderinden ÖNCE; tahmin = 7 gün önceki aynı günün fiyatları.",
+ "batarya_kusursuz_yillik": 245.8,
+ "batarya_tahminle_yillik": 245.8,
+ "batarya_yakalama": 1.0
+}

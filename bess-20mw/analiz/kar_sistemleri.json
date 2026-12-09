@@ -1,0 +1,37 @@
+{
+ "0_temel": {
+  "batarya": 226.4,
+  "santral_sekonder": 128.8,
+  "toplam": 355.2,
+  "yatirim": 360.0
+ },
+ "1_min_yuk_200": {
+  "santral_sekonder": 193.2,
+  "ek": 64.4
+ },
+ "1_min_yuk_150": {
+  "santral_sekonder": 257.6,
+  "ek": 128.8
+ },
+ "2_primer_devri": {
+  "pay_mw": 17.5,
+  "serbest_kalan_marj": 242.9,
+  "santralin_kaybettigi_primer_geliri": 213.7,
+  "ek_odemeliyse": 29.2,
+  "ek_odemesizse": 242.9,
+  "not": "Yalnız santral bugün 17,5 MW primeri kendisi tutuyorsa geçerli. Ödemeli ise küçük, ödemesiz zorunluluk ise büyük kazanç."
+ },
+ "3_ucuz_batarya": {
+  "yatirim": 288.0,
+  "batarya": 229.3,
+  "geri_odeme": 1.26,
+  "yatirim_tasarrufu": 72.0
+ },
+ "4_hepsi": {
+  "santral_sekonder": 193.2,
+  "batarya": 229.3,
+  "yatirim": 288.0,
+  "toplam_temkinli": 451.7,
+  "toplam_iyimser": 665.4
+ }
+}

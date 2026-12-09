@@ -93,7 +93,7 @@ def ozet_yaz(ptf, v):
 # ---------------------------------------------------------------------------
 # 2) Optimizasyon
 # ---------------------------------------------------------------------------
-def coz(p, v, batarya_mw, batarya_mwh, santral_sfk=True, pfk_pazar_max=None, **degisiklik):
+def coz(p, v, batarya_mw, batarya_mwh, santral_sfk=True, pfk_pazar_max=None, vektor=False, **degisiklik):
     """Bir senaryoyu çözer. degisiklik ile VARSAYIMLAR'dan herhangi biri geçici olarak değiştirilebilir,
     örn. coz(p, V, 20, 40, pfk_fiyat=669)."""
     v = {**v, **degisiklik}
@@ -171,6 +171,7 @@ def coz(p, v, batarya_mw, batarya_mwh, santral_sfk=True, pfk_pazar_max=None, **d
         "portfoy_net_mtl": artis - gider,
         "ort_primer_mw": rp.mean(),
         "ort_santral_sekonder_mw": sp.mean(),
+        **({"vektor": {"g": g, "c": c, "d": d, "rp": rp, "rs": rs, "sp": sp, "referans_mtl": referans / 1e6}} if vektor else {}),
     }
 
 
