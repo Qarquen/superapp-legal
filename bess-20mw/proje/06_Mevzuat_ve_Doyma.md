@@ -73,3 +73,47 @@ Primere ayırabilecekleri miktar 1,25 kuralından bizim hesabımız. İki tesis 
 3. Primer geliri hızlı ama geçici: geri ödemeyi doyma gelmeden tamamlamak için hızlı devreye alma (12–15 ay) şart.
 4. Kalıcı gelir santralin sekonderi. Dengesizlik geri ödemesi ayrıca hesaba eklenmeli.
 5. Fiyat teyidi açık: Haziran–Kasım 2026 primer fiyatları EPİAŞ Şeffaflık’tan indirilmeli. Yolu: Elektrik → Piyasalar → Yan Hizmetler → PFK Fiyatı / SFK Fiyatı → Excel. Eski `.xhtml` linkleri artık çalışmıyor.
+
+## 5. Fiyat teyidi: gerçek 2026 primer ve sekonder fiyatları
+
+Kaynak: EPİAŞ günlük bültenleri. Herkese açık PDF’lerdeki “Yan Hizmetler Piyasası” tablosu, 1 Ocak – 8 Aralık 2026, 329 gün, saatlik. Kod: `analiz/bulten_fiyat_cek.py`. Aylık özet: `analiz/yan_hizmet_aylik_2026.json`.
+
+**Kontrol:** Ocak–Mart ortalaması 1.864 çıktı. Daha önce kullandığımız 1.879 ile tutarlı.
+
+| Ay | Primer ort. | Primer en düşük–en yüksek | Sekonder ort. |
+|---|---|---|---|
+| Oca | 1.305 | 593–3.500 | 1.006 |
+| Şub | 1.426 | 617–3.000 | 2.750 |
+| Mar | 2.822 | 1.143–6.466 | 4.235 |
+| Nis | 3.743 | 1.750–7.550 | 3.300 |
+| May | 3.634 | 2.174–8.632 | 2.570 |
+| Haz | 3.025 | 1.908–6.901 | 5.085 |
+| **Tem** | **1.006** | 418–3.150 | 3.338 |
+| Ağu | 996 | 399–2.300 | 2.423 |
+| Eyl | 830 | 425–2.010 | 2.894 |
+| Eki | 1.077 | 399–3.048 | 2.759 |
+| Kas | 866 | 388–3.000 | 2.754 |
+| Ara (ilk 8 gün) | 729 | 347–2.343 | 1.772 |
+
+Tüm fiyatlar TL/MW-saat.
+
+**Okuma:**
+- Bataryalar primere girdikten sonra (Haziran ortası) primer fiyatı Temmuz’da üçte bire indi. O günden beri ~850–1.000 aralığında ve düşüş eğiliminde.
+- 560 eşiğinin hâlâ üstünde, ama Ocak–Mart’taki 1.879 artık geçerli değil.
+- Sekonder ise Temmuz–Kasım boyunca ~2.400–3.300 aralığında kaldı. Ocak–Kasım ortalaması ~3.000.
+
+### Gerçek fiyatlarla sonuç (`analiz/boyut_guncel_fiyat.py`)
+
+Eylül–Kasım ortalaması kullanıldı: primer 925, sekonder 2.800. Değerler basit geri ödeme, vergi öncesi.
+
+| Boyut | Yatırım | 370 sınırı brüt | 370 sınırı net | Primer 500’e inerse (brüt / net) |
+|---|---|---|---|---|
+| 30/45 | 469 | 3,8 yıl | 2,9 yıl | 6,2 / 5,8 yıl |
+| 30/120 | 825 | 3,6 yıl | 3,1 yıl | 3,9 / 3,8 yıl |
+| 30/240 (sekondere 4 saat blok) | 1.395 | 4,1 yıl | 3,2 yıl | 4,1 / 3,2 yıl |
+
+Yatırım milyon TL.
+
+**Santralin yatırımsız sekonderi:** Sekonder 2.800’de yılda ~245 milyon TL net. Bu, %71 yakalama ile gerçekçi tahmin. 2.000 fiyatında bu rakam 91 milyon TL idi. Artık en büyük ve en ucuz kâr kalemi bu. **Santral bugün sekonder veriyor mu (veri talebi B1–B2), en önemli soru oldu.**
+
+**Model uyarısı:** Model aynı saatte bataryanın hem primer hem sekonder tutmasına izin veriyor; TEİAŞ buna izin vermiyor (md. 10(3)). Bu yüzden 30/120’nin geliri biraz iyimser olabilir.

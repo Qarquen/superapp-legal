@@ -1,0 +1,113 @@
+{
+ "kaynak": "EPİAŞ günlük bültenleri, Yan Hizmetler Piyasası tablosu (saatlik), TL/MW",
+ "aylar": {
+  "2026-01": {
+   "gun": 31,
+   "pfk_ort": 1305,
+   "pfk_min": 593.0,
+   "pfk_max": 3500.0,
+   "pfk_mw_ort": 419,
+   "sfk_ort": 1006,
+   "sfk_mw_ort": 960
+  },
+  "2026-02": {
+   "gun": 26,
+   "pfk_ort": 1426,
+   "pfk_min": 616.99,
+   "pfk_max": 2999.99,
+   "pfk_mw_ort": 413,
+   "sfk_ort": 2750,
+   "sfk_mw_ort": 956
+  },
+  "2026-03": {
+   "gun": 30,
+   "pfk_ort": 2822,
+   "pfk_min": 1143.03,
+   "pfk_max": 6466.01,
+   "pfk_mw_ort": 384,
+   "sfk_ort": 4235,
+   "sfk_mw_ort": 934
+  },
+  "2026-04": {
+   "gun": 26,
+   "pfk_ort": 3743,
+   "pfk_min": 1750.0,
+   "pfk_max": 7550.0,
+   "pfk_mw_ort": 326,
+   "sfk_ort": 3300,
+   "sfk_mw_ort": 944
+  },
+  "2026-05": {
+   "gun": 31,
+   "pfk_ort": 3634,
+   "pfk_min": 2174.0,
+   "pfk_max": 8632.3,
+   "pfk_mw_ort": 291,
+   "sfk_ort": 2570,
+   "sfk_mw_ort": 878
+  },
+  "2026-06": {
+   "gun": 28,
+   "pfk_ort": 3025,
+   "pfk_min": 1908.0,
+   "pfk_max": 6900.7,
+   "pfk_mw_ort": 366,
+   "sfk_ort": 5085,
+   "sfk_mw_ort": 1005
+  },
+  "2026-07": {
+   "gun": 30,
+   "pfk_ort": 1006,
+   "pfk_min": 418.01,
+   "pfk_max": 3150.0,
+   "pfk_mw_ort": 428,
+   "sfk_ort": 3338,
+   "sfk_mw_ort": 1057
+  },
+  "2026-08": {
+   "gun": 30,
+   "pfk_ort": 996,
+   "pfk_min": 399.0,
+   "pfk_max": 2300.0,
+   "pfk_mw_ort": 426,
+   "sfk_ort": 2423,
+   "sfk_mw_ort": 1041
+  },
+  "2026-09": {
+   "gun": 29,
+   "pfk_ort": 830,
+   "pfk_min": 424.96,
+   "pfk_max": 2010.0,
+   "pfk_mw_ort": 430,
+   "sfk_ort": 2894,
+   "sfk_mw_ort": 1021
+  },
+  "2026-10": {
+   "gun": 30,
+   "pfk_ort": 1077,
+   "pfk_min": 399.01,
+   "pfk_max": 3048.01,
+   "pfk_mw_ort": 436,
+   "sfk_ort": 2759,
+   "sfk_mw_ort": 1007
+  },
+  "2026-11": {
+   "gun": 30,
+   "pfk_ort": 866,
+   "pfk_min": 388.0,
+   "pfk_max": 3000.0,
+   "pfk_mw_ort": 429,
+   "sfk_ort": 2754,
+   "sfk_mw_ort": 996
+  },
+  "2026-12": {
+   "gun": 8,
+   "pfk_ort": 729,
+   "pfk_min": 346.97,
+   "pfk_max": 2343.01,
+   "pfk_mw_ort": 432,
+   "sfk_ort": 1772,
+   "sfk_mw_ort": 1017
+  }
+ }
+}
