@@ -95,8 +95,31 @@ Tarih: 14.12.2026. Durum: tahminler kontrol edildi, teklif yok.
 - Amortisman süresi.
 - Finansman.
 
+## 5. VAP hibesi (Enerji Bakanlığı, Verimlilik Artırıcı Proje)
+
+Kaynak: VAP Destek Programı Uygulama Usul ve Esasları (25.11.2024 tarihli eski metni yürürlükten kaldıran güncel metin, Lexpera).
+
+**Ne veriyor:** Proje bedelinin (KDV hariç) en fazla %30'u, ama yıllık üst limitle (md. 7(4)). 2026 üst limiti ≈27,09 M TL (danışman kaynakları; Bakanlık duyurusundan teyit edilmeli). Bizim 470–630 M TL'lik projede bu **≈%4–6** demek: yaklaşık **1 aylık kâr**. Geri ödemeyi 2,2 → ≈2,1 yıla çeker.
+
+**Şartlar (md. 5):** EVDES üyeliği, enerji yöneticisi, bilgi verme yükümlülüğü, **ISO 50001 belgesi**. Ekipman işletme sınırı içinde ve mülkiyeti başvuranda olmalı (md. 6(8)).
+
+**Engeller:**
+- Proje "verimsizlik ve kayıpları gidermek" için olmalı (md. 6(1)); tasarruf öncesi/sonrası ölçülür, ödeme için gerçekleşen tasarruf %90'ın üstünde olmalı. Batarya kendi başına enerji tasarrufu yapmaz, kayıp ekler.
+- **Yeni tesis kurulumu** ve leasing projeleri kapsam dışı (md. 6(7)). Batarya "yeni tesis" sayılabilir.
+- Uygulamasına başlanmış projeye destek yok; **proje başlangıç tarihinden önce kesilen faturaya ödeme yapılmaz** (md. 6(7)a, 15). Bakanlık başvuru dönemlerini kendisi ilan eder.
+- Başka kamu desteği alınan ekipmana VAP başvurusu yapılamaz (md. 15(1)). **Yatırım teşvik belgesiyle çakışabilir** (gümrük muafiyeti, KDV istisnası).
+
+**Savunulabilir gerekçe:** Kömür santrali primer rezervi genelde türbin vanalarını kısarak tutar; bu ısı oranını bozar. Primeri bataryaya devredince vanalar açılır, santralin birim yakıt tüketimi düşer. Bu ölçülebilir bir verimlilik artışıdır ve asgari tasarruf eşiği (sanayi/enerji için ≈150 kW) kolayca aşılır. Ama kabul Bakanlık komisyonunun takdirinde (md. 6(7)ı).
+
+**Karar notu:**
+- Hibe ≈27 M TL, gecikmenin maliyeti ≈25 M TL/ay. Başvuru, siparişi bir aydan fazla geciktirecekse değmez.
+- VAP ile teşvik belgesi arasında seçim gerekebilir. 2027'de LFP'deki %30 ilave gümrük vergisi geri gelirse teşvik belgesinin gümrük muafiyeti (≈40 M TL) VAP'tan büyük olabilir. Mali müşavirle karşılaştırılmalı.
+
+**Santralden öğrenilecek:** ISO 50001 ve enerji yöneticisi var mı? Primer bugün vana kısmayla mı tutuluyor, kaç % ısı oranı kaybı var? EVDES üyeliği var mı?
+
 ## Kaynaklar
 
 - BNEF / Ember 2025 BESS fiyatları
 - CB Kararı 11508 (RG 11.07.2026), GTİP 8507.60.00.00.21
 - Çin Maliye Bakanlığı, 9.1.2026: pil ihracat KDV iadesi 1.4.2026'da %9'dan %6'ya iniyor, 1.1.2027'de sıfırlanıyor
+- VAP Destek Programı Hakkında Uygulama Usul ve Esasları (Lexpera metni), md. 5, 6, 7, 15
