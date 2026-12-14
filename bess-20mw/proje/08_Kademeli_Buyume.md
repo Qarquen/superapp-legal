@@ -37,9 +37,8 @@ Burada da ikinci kademe zayıf. Model kendi girişimizin primer fiyatını düş
 
 1. **İlk boyutu doğru seç.** Ö5 cevabı "net" ise baştan ≈40 MW'a kadar çık; sonradan ikinci kademe kurmak (ikinci EPC, ikinci TEİAŞ testi) daha pahalı.
 2. **Mevcut bataryayı sağlıklı tut.** Kârın bir kısmı ek modüle (augmentation) ayrılır; 30 MW'lık belgeli kapasite korunur.
-3. **Başka bağlantı noktası.** Aynı model başka bir sınır boşluğu olan yerde tekrar edilebilir:
-   - grubun diğer santralleri;
-   - İzmir Demir Çelik tüketim tarafı. 19.10.2026 Yan Hizmetler değişikliği talep tarafının katılımını açtı; ark ocağının harmonik sorunları ve tepe güç bedelleri ayrı değer. Bunun için çelik fabrikasının saatlik tüketim verisi gerekiyor.
+3. **Başka bağlantı noktası.** Aynı model, sınırında boşluk olan başka bir santralde tekrar edilebilir (grubun diğer santralleri).
+   - İzmir Demir Çelik tarafı **batarya işi değil**: ark ocağının sorunu flicker ve harmonik; çözümü STATCOM/SVC ve harmonik filtre. Trafo merkezindeki harmonik açmaları santrali etkiliyorsa bu ayrı bir proje olarak çelik tarafında ele alınmalı.
 4. **Bağımsız depolama lisansı** zor: 33 GW ön lisans birikmiş, bağlantı kapasitesi kıt.
 
 **Sonuç:** Bu santralde batarya "bir kere doğru boyutta" yapılacak iş. Büyüme, kârı başka bağlantı noktalarına taşımakla olur.
