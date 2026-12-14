@@ -38,7 +38,19 @@ Burada da ikinci kademe zayıf. Model kendi girişimizin primer fiyatını düş
 1. **İlk boyutu doğru seç.** Ö5 cevabı "net" ise baştan ≈40 MW'a kadar çık; sonradan ikinci kademe kurmak (ikinci EPC, ikinci TEİAŞ testi) daha pahalı.
 2. **Mevcut bataryayı sağlıklı tut.** Kârın bir kısmı ek modüle (augmentation) ayrılır; 30 MW'lık belgeli kapasite korunur.
 3. **Başka bağlantı noktası.** Aynı model, sınırında boşluk olan başka bir santralde tekrar edilebilir (grubun diğer santralleri).
-   - İzmir Demir Çelik tarafı **batarya işi değil**: ark ocağının sorunu flicker ve harmonik; çözümü STATCOM/SVC ve harmonik filtre. Trafo merkezindeki harmonik açmaları santrali etkiliyorsa bu ayrı bir proje olarak çelik tarafında ele alınmalı.
+   - İzmir Demir Çelik tarafı büyüme alanı değil (ark ocağı yükü batarya ile dengelenmez). Ama harmonik sorununa **bataryanın PCS'i kısmen yardım edebilir**: bkz. bölüm 5.
 4. **Bağımsız depolama lisansı** zor: 33 GW ön lisans birikmiş, bağlantı kapasitesi kıt.
 
 **Sonuç:** Bu santralde batarya "bir kere doğru boyutta" yapılacak iş. Büyüme, kârı başka bağlantı noktalarına taşımakla olur.
+
+## 5. Harmonik: bataryadan yan fayda
+
+- **Batarya çözmez, ama yardım eder.** Ark ocağının flicker ve harmonik sorununun asıl çözümü kaynağında, İDÇ ocak barasında SVC/STATCOM ve pasif filtrelerdir.
+- **Bataryanın PCS'i aslında bir STATCOM'dur.** Uygun seçilirse:
+  - reaktif güç verir,
+  - düşük dereceli harmonikleri (≈2.–13.) aktif olarak süzer,
+  - grid-forming tipte ise gerilimi tutar.
+  Bunun için şartnamede şu istenir: PCS **≈%20 fazla MVA** (30 MW için ≈36 MVA; tam aktif güçte ≈20 Mvar boş kalır), STATCOM modu ve aktif harmonik filtre fonksiyonu **ayrı fiyatlı opsiyon** olarak.
+- **Sınır:** Batarya santral 34,5 kV barasına bağlanırsa kendi bağlantı noktasındaki harmoniği süzer, İDÇ'nin barasındakini değil. Etki ortak trafo merkezinde kısmi kalır. Ark ocağı yükü onlarca MVA ve milisaniyede oynar; 36 MVA'lık PCS bunun tamamını karşılayamaz.
+- **Ters risk:** Kirli barada evirici korumaları açabilir. Şartnamede PCS'in ölçülen THD ve flicker seviyesinde **açmadan** çalışacağı garanti edilmeli. Yoksa primer kullanılabilirliği (ve %25 ceza) tehlikeye girer.
+- **Para:** Harmonik açmalarının santrale maliyeti (kayıp üretim, yan hizmet cezası) E1 verisiyle hesaplanır. Bu, PCS opsiyonunun ve gerekirse İDÇ tarafında ayrı bir STATCOM projesinin gerekçesi olur.

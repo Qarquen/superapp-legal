@@ -54,6 +54,16 @@ Plan: santralin bugün tuttuğu primeri 30 MW bataryaya devretmek, santralin ban
 | D2 | Bağlanılacak gerilim seviyesi, boş fider var mı? | Trafo ve hücre maliyeti. |
 | D3 | Yangın ve sigorta şartları (mevcut poliçe) | Kömür sahasında lityum konteyner için ek şartlar. |
 
+## E. Güç kalitesi (İDÇ ark ocağı harmonikleri)
+
+| # | Soru | Neden önemli |
+|---|---|---|
+| E1 | Harmonik kaynaklı açma kayıtları: tarih, süre, hangi kesici/röle, santral mi İDÇ mi açtı | Açma sırasında yan hizmet verilemezse ödeme yok + %25 ceza; kaybın parasal değeri. |
+| E2 | Trafo merkezindeki güç kalitesi ölçümleri (TEİAŞ PQ cihazı veya santral analizörü): THD, 2.–13. harmonik, ara harmonikler, flicker (Pst/Plt) | Bataryanın PCS'inin ne kadarını filtreleyebileceğini ve dayanması gereken seviyeyi belirler. |
+| E3 | İDÇ'de mevcut kompanzasyon: SVC/STATCOM/filtre var mı, gücü (Mvar), çalışıyor mu? | Eksik olan kısım ayrı proje mi, bataryayla mı karşılanır? |
+| E4 | Ark ocağı ve pota ocağı trafolarının gücü (MVA), hangi baraya bağlı | Sorunun büyüklüğü; filtre/STATCOM boyutu. |
+| E5 | TEİAŞ'tan güç kalitesi uyarısı ya da yazısı geldi mi? | Yaptırım riski ve aciliyet. |
+
 ---
 
 *Cevaplar geldiğinde `analiz/` klasöründeki model güncellenip yatırım kararı (K3) bu veriyle verilecek.*
